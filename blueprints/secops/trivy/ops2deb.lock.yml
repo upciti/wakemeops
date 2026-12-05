@@ -412,12 +412,6 @@
 - url: https://github.com/aquasecurity/trivy/releases/download/v0.42.1/trivy_0.42.1_Linux-ARM64.tar.gz
   sha256: cad74fc7c0a6a96ad0721987acda2e529b0b77db754c67e65bec8667b50d9ca5
   timestamp: 2023-06-08 15:17:30+00:00
-- url: https://github.com/aquasecurity/trivy/releases/download/v0.51.4/trivy_0.51.4_Linux-64bit.tar.gz
-  sha256: eee127e93ed40e8f1c7bc2baa062a2635b01346a287046207d186c14b7a33af3
-  timestamp: 2024-05-24 15:06:05+00:00
-- url: https://github.com/aquasecurity/trivy/releases/download/v0.51.4/trivy_0.51.4_Linux-ARM64.tar.gz
-  sha256: 9f8662f99478e4e13f4f20acaabd148057e60f8b7d886d7bb54bacf9793865df
-  timestamp: 2024-05-24 15:06:05+00:00
 - url: https://github.com/aquasecurity/trivy/releases/download/v0.52.0/trivy_0.52.0_Linux-64bit.tar.gz
   sha256: 8d8887b315ef5dddf6c4a7eb28ed3f391e6dc587e330c4bea3788ffb679f6522
   timestamp: 2024-06-03 09:05:56+00:00
@@ -712,3 +706,9 @@
 - url: https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-ARM64.tar.gz
   sha256: ab9d51f86e6a5fb936f605faff6b593ac51bc378fff4d3e8b9d58358b9c367c3
   timestamp: 2026-11-05 18:03:56+00:00
+- url: https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-64bit.tar.gz
+  sha256: c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6
+  timestamp: 2026-12-05 12:04:32+00:00
+- url: https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-ARM64.tar.gz
+  sha256: fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595
+  timestamp: 2026-12-05 12:04:32+00:00

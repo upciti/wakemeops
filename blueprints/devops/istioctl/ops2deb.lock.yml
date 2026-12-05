@@ -52,15 +52,6 @@
 - url: https://github.com/istio/istio/releases/download/1.13.2/istio-1.13.2-linux-armv7.tar.gz
   sha256: 7fcbc2514c9cad3756557bb49015707f9ede72478980aa79ddaf22090d507929
   timestamp: 2022-03-24 01:26:26+00:00
-- url: https://github.com/istio/istio/releases/download/1.19.3/istio-1.19.3-linux-amd64.tar.gz
-  sha256: 76068a07f76b62129c0d475bad477ffc1c06b3795cce6fae1eb3fb882a66ad35
-  timestamp: 2023-10-13 12:33:59+00:00
-- url: https://github.com/istio/istio/releases/download/1.19.3/istio-1.19.3-linux-arm64.tar.gz
-  sha256: 97e782084fe9b4bc9087cf04a23a1e4832cf37988ebdc43071821805e7628ff5
-  timestamp: 2023-10-13 12:33:59+00:00
-- url: https://github.com/istio/istio/releases/download/1.19.3/istio-1.19.3-linux-armv7.tar.gz
-  sha256: 3ae088817f46de6aabf66aceb89369e4478ed9d91ababc931027118161fa5583
-  timestamp: 2023-10-13 12:33:59+00:00
 - url: https://github.com/istio/istio/releases/download/1.19.4/istio-1.19.4-linux-amd64.tar.gz
   sha256: 6511ee009ba6f159776fea44e3fb901d89855a05417528c9e5eaae7cd690707c
   timestamp: 2023-11-14 03:17:25+00:00
@@ -502,3 +493,12 @@
 - url: https://github.com/istio/istio/releases/download/1.32.0/istio-1.32.0-linux-armv7.tar.gz
   sha256: eb0f0268790f0af1d8fd371daf5babb38b5fe2e0dfcec8abf0943c148559057d
   timestamp: 2026-11-10 00:06:16+00:00
+- url: https://github.com/istio/istio/releases/download/1.32.1/istio-1.32.1-linux-amd64.tar.gz
+  sha256: 8bacf029d2aa34503d0af3ed90e4fb1d2721d461840aa4557c0e858a0e3abb50
+  timestamp: 2026-12-05 12:04:31+00:00
+- url: https://github.com/istio/istio/releases/download/1.32.1/istio-1.32.1-linux-arm64.tar.gz
+  sha256: 5cdd3f823ed25381c8d0277b159e2b3763f2176c9ad1527957bcd1f776d6a7e0
+  timestamp: 2026-12-05 12:04:31+00:00
+- url: https://github.com/istio/istio/releases/download/1.32.1/istio-1.32.1-linux-armv7.tar.gz
+  sha256: c560e5bdd8f76cfd34d96ab8b615a48b70c66f6e8224983e274c9c3634f6d1af
+  timestamp: 2026-12-05 12:04:31+00:00
