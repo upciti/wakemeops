@@ -52,12 +52,6 @@
 - url: https://get.helm.sh/helm-v3.9.1-linux-arm64.tar.gz
   sha256: 655dbceb4ab4b246af2214e669b9d44e3a35f170f39df8eebdb8d87619c585d1
   timestamp: 2022-07-13 20:26:10+00:00
-- url: https://get.helm.sh/helm-v3.13.0-linux-amd64.tar.gz
-  sha256: 138676351483e61d12dfade70da6c03d471bbdcac84eaadeb5e1d06fa114a24f
-  timestamp: 2023-09-27 21:14:25+00:00
-- url: https://get.helm.sh/helm-v3.13.0-linux-arm.tar.gz
-  sha256: bb2cdde0d12c55f65e88e7c398e67463e74bc236f68b7f307a73174b35628c2e
-  timestamp: 2023-09-27 21:14:25+00:00
 - url: https://get.helm.sh/helm-v3.13.1-linux-amd64.tar.gz
   sha256: 98c363564d00afd0cc3088e8f830f2a0eeb5f28755b3d8c48df89866374a1ed0
   timestamp: 2023-10-13 12:33:59+00:00
@@ -352,3 +346,9 @@
 - url: https://get.helm.sh/helm-v4.3.2-linux-arm.tar.gz
   sha256: 4af438abdb38723ab63928dead4740a41241daa46b591d5ab12a53f6828099d7
   timestamp: 2026-11-13 06:04:50+00:00
+- url: https://get.helm.sh/helm-v4.3.3-linux-amd64.tar.gz
+  sha256: 6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460656
+  timestamp: 2026-12-07 18:04:12+00:00
+- url: https://get.helm.sh/helm-v4.3.3-linux-arm.tar.gz
+  sha256: 747d3a201387f067c263c4a1f4262215fb4484434c39fe83f148dfe318776c7b
+  timestamp: 2026-12-07 18:04:12+00:00
