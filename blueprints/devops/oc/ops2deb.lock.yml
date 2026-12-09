@@ -4,12 +4,6 @@
 - url: https://github.com/okd-project/okd/releases/download/4.15.0-0.okd-2024-03-10-010116/openshift-client-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
   sha256: 90a357d420008494e0ea898801ddf39da11cab4270b778ee01a72bda7835a3a9
   timestamp: 2024-11-25 11:13:58+00:00
-- url: https://mirror.openshift.com/pub/openshift-v4/clients/ocp/4.19.15/openshift-client-linux-arm64.tar.gz
-  sha256: 60c5dac8aa39b7b1cfc8c3ffe0b7230bdac870c7bd455071b07541cb48b3c3c3
-  timestamp: 2025-10-03 12:03:23+00:00
-- url: https://mirror.openshift.com/pub/openshift-v4/clients/ocp/4.19.15/openshift-client-linux.tar.gz
-  sha256: 602ca1331bd1e616310a41da08f3e24f6923886e7a752ace8e4a3bb4a1adff73
-  timestamp: 2025-10-03 12:03:23+00:00
 - url: https://mirror.openshift.com/pub/openshift-v4/clients/ocp/4.19.16/openshift-client-linux-arm64.tar.gz
   sha256: 63354316409a1c9ca7de16fc7c82f123f2c543f88ac70dc99556ff5a412d8fb1
   timestamp: 2025-10-13 12:04:05+00:00
@@ -304,3 +298,9 @@
 - url: https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.3/openshift-client-linux.tar.gz
   sha256: 2ff356aaca6da32c111b9198614d85c128ff5e9f7e6ba0e397b54f8505d50dee
   timestamp: 2026-12-07 18:04:12+00:00
+- url: https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.4/openshift-client-linux-arm64.tar.gz
+  sha256: 418472ec89b76f6dbad4c688d525ef4344f273c4ae939bc086d3a1dd37d2f93d
+  timestamp: 2026-12-09 00:07:18+00:00
+- url: https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.4/openshift-client-linux.tar.gz
+  sha256: c7a79ec95aacd02d78b0fa4fca447a8907c5f550cefd24d532ee4e54348a0bf7
+  timestamp: 2026-12-09 00:07:18+00:00
