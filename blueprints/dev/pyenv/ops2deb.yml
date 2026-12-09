@@ -23,7 +23,6 @@
 - name: pyenv
   matrix:
     versions:
-      - 2.6.0
       - 2.6.1
       - 2.6.2
       - 2.6.3
@@ -73,6 +72,7 @@
       - 2.8.13
       - 2.8.14
       - 2.8.15
+      - 2.9.0
   architecture: all
   homepage: https://github.com/pyenv/pyenv
   summary: simple Python version management
