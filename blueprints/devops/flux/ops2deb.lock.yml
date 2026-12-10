@@ -16,15 +16,6 @@
 - url: https://github.com/fluxcd/flux2/releases/download/v0.24.1/flux_0.24.1_linux_amd64.tar.gz
   sha256: 3373a272ff888772e40647e90ba41dfa232e7482df62b10735cdd86a25e42178
   timestamp: 2021-12-14 15:37:09+00:00
-- url: https://github.com/fluxcd/flux2/releases/download/v0.40.0/flux_0.40.0_linux_amd64.tar.gz
-  sha256: 71221e5869a31492f393967d9b5a4e8635f0171d4a59faf5d1d3e6cac4e6c3fb
-  timestamp: 2023-02-20 16:20:38+00:00
-- url: https://github.com/fluxcd/flux2/releases/download/v0.40.0/flux_0.40.0_linux_arm.tar.gz
-  sha256: a495e0402c4ea573adc0ac0df4d93631dbe0ac7bb5e2ac32593016c21e501647
-  timestamp: 2023-02-20 16:20:38+00:00
-- url: https://github.com/fluxcd/flux2/releases/download/v0.40.0/flux_0.40.0_linux_arm64.tar.gz
-  sha256: 5bd4607efbcb91c1591e7e1745e29b853bf53770aa8897ff0c7f9c357cb2164f
-  timestamp: 2023-02-20 16:20:38+00:00
 - url: https://github.com/fluxcd/flux2/releases/download/v0.40.1/flux_0.40.1_linux_amd64.tar.gz
   sha256: a24380f8bfbb7ad9b5e692b304c02ad501cdba1b4d60ae652afb743fbe330618
   timestamp: 2023-02-23 16:21:00+00:00
@@ -466,3 +457,12 @@
 - url: https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm64.tar.gz
   sha256: da18ddb25c9614405d9e2f13ad014fd660bfcbe7218674cabf9325db73f811e2
   timestamp: 2026-12-07 18:04:12+00:00
+- url: https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_amd64.tar.gz
+  sha256: bb8d4e122bbd22224ecbbd519e0ef65d74e2468410f4293ad56926d1db769544
+  timestamp: 2026-12-10 18:02:51+00:00
+- url: https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm.tar.gz
+  sha256: 95fd8d589fa02b81605b522107945b1973dcfd06bad4bf0d1d26e11099950461
+  timestamp: 2026-12-10 18:02:51+00:00
+- url: https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm64.tar.gz
+  sha256: 08465ab8689552fa14cf595e83ce643f2a8576eb8b01251d7d7e5604302a82c6
+  timestamp: 2026-12-10 18:02:51+00:00

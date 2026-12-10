@@ -448,15 +448,6 @@
 - url: https://github.com/astral-sh/uv/releases/download/0.6.7/uv-x86_64-unknown-linux-gnu.tar.gz
   sha256: 601c2b1147117c4471a154b4cebbdb31c818105f796d5f8115fe42d2526689c8
   timestamp: 2025-03-18 03:17:18+00:00
-- url: https://github.com/astral-sh/uv/releases/download/0.11.18/uv-aarch64-unknown-linux-musl.tar.gz
-  sha256: 6d895725333680bf7633ad635baff8e49dc45d3b52e00b2b3adf6ced41f2ebe2
-  timestamp: 2026-06-02 00:35:36+00:00
-- url: https://github.com/astral-sh/uv/releases/download/0.11.18/uv-armv7-unknown-linux-gnueabihf.tar.gz
-  sha256: a70a8b1124dc1fabcce9f2bbe6591c72a05d49df74125d1c327b5745f2becbb6
-  timestamp: 2026-06-02 00:35:36+00:00
-- url: https://github.com/astral-sh/uv/releases/download/0.11.18/uv-x86_64-unknown-linux-gnu.tar.gz
-  sha256: 588f3e360f69ce02b6982aa99f2240e803933a6b7e176ac01617830adf955add
-  timestamp: 2026-06-02 00:35:36+00:00
 - url: https://github.com/astral-sh/uv/releases/download/0.11.19/uv-aarch64-unknown-linux-musl.tar.gz
   sha256: 767629b64cdf078c32e42819db28d5ca868b8dc7e3a879967fadc3e4f7f66be3
   timestamp: 2026-06-04 00:40:48+00:00
@@ -898,3 +889,12 @@
 - url: https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz
   sha256: f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9
   timestamp: 2026-12-07 18:04:12+00:00
+- url: https://github.com/astral-sh/uv/releases/download/0.13.14/uv-aarch64-unknown-linux-musl.tar.gz
+  sha256: 1ab3f15aa9ab8bb856dc183edd2348e4e0f6ec26733d89e3ebd1de4f4611c66f
+  timestamp: 2026-12-10 18:02:51+00:00
+- url: https://github.com/astral-sh/uv/releases/download/0.13.14/uv-armv7-unknown-linux-gnueabihf.tar.gz
+  sha256: a5cabdcadc0f9e662c04510b36c21948f0e0cd34d66d0ee2ebc7aac5c503b6db
+  timestamp: 2026-12-10 18:02:51+00:00
+- url: https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-unknown-linux-gnu.tar.gz
+  sha256: 7102a7a85acbd33cd847451ead0b1e955ce28029e17ddb6bcc2bbc35f8fa2595
+  timestamp: 2026-12-10 18:02:51+00:00
