@@ -1,9 +1,3 @@
-- url: https://github.com/goreleaser/goreleaser/releases/download/v2.4.1/goreleaser_Linux_arm64.tar.gz
-  sha256: 12d056035cb1e63b64311c2c2021f61d83a9b23325d75015aa65f79bf032e4a1
-  timestamp: 2024-11-02 21:05:59+00:00
-- url: https://github.com/goreleaser/goreleaser/releases/download/v2.4.1/goreleaser_Linux_x86_64.tar.gz
-  sha256: cf1155bc7512fe5cb026ec1c2141ffa9159e12e00a18b3ed56eda5eeb5e8b0ad
-  timestamp: 2024-11-02 21:05:59+00:00
 - url: https://github.com/goreleaser/goreleaser/releases/download/v2.4.2/goreleaser_Linux_arm64.tar.gz
   sha256: daad5d24272791751abd3b026644062b2d2d0e2a677371ed44eceee0a24592f8
   timestamp: 2024-11-04 15:06:54+00:00
@@ -298,3 +292,9 @@
 - url: https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Linux_x86_64.tar.gz
   sha256: ec0820f23721d75a7ab89286ef21d5bcc4693c499c8a4e2872de34bc7289fa7f
   timestamp: 2026-12-07 18:04:12+00:00
+- url: https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Linux_arm64.tar.gz
+  sha256: c2186d626995175f51927d895e2a596dd2cf9da3be076349a39a20e7e0562b1b
+  timestamp: 2026-12-10 18:02:51+00:00
+- url: https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Linux_x86_64.tar.gz
+  sha256: 73322553fcadde34cb79b8f889d97f08065d9eb33d54aa99a14500fd3c3def02
+  timestamp: 2026-12-10 18:02:51+00:00
