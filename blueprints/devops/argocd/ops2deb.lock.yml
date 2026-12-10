@@ -1,9 +1,3 @@
-- url: https://github.com/argoproj/argo-cd/releases/download/v2.14.9/argocd-linux-amd64
-  sha256: b7e91eef22e7b2a71f1b1b1753fbb363dc2e56ada2064392a328ed7f418eedd3
-  timestamp: 2025-04-02 21:14:21+00:00
-- url: https://github.com/argoproj/argo-cd/releases/download/v2.14.9/argocd-linux-arm64
-  sha256: ff044f62c31b70f97e7ebffb75c7a8b0acc3301c375fabeeee11fbfb7946564f
-  timestamp: 2025-04-02 21:14:21+00:00
 - url: https://github.com/argoproj/argo-cd/releases/download/v2.14.10/argocd-linux-amd64
   sha256: d1750274a336f0a090abf196a832cee14cb9f1c2fc3d20d80b0dbfeff83550fa
   timestamp: 2025-04-16 15:08:51+00:00
@@ -298,3 +292,9 @@
 - url: https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-arm64
   sha256: 805dc42b103d5cd5d065d7740d106c04a0bc1f29b14b3413236068a6107ee7fb
   timestamp: 2026-12-07 18:04:12+00:00
+- url: https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-linux-amd64
+  sha256: 7d501846c7fadf6e2cd3d077fb522f5464f9000b795c0530a154ed080dba8a51
+  timestamp: 2026-12-10 00:08:03+00:00
+- url: https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-linux-arm64
+  sha256: 00f13d0d5d84b8c9652613573027a19f9034dc6a8fc98c8113df3d4919de7027
+  timestamp: 2026-12-10 00:08:03+00:00

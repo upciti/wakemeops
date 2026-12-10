@@ -56,7 +56,6 @@
       - amd64
       - arm64
     versions:
-      - 1.80.2
       - 1.81.0
       - 1.82.0
       - 1.83.0
@@ -106,6 +105,7 @@
       - 1.135.0
       - 1.136.0
       - 1.137.0
+      - 1.138.0
   homepage: https://gitlab.com/gitlab-org/cli
   summary: Gitlab on the command line
   description: |-
