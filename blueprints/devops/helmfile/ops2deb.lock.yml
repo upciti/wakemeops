@@ -40,12 +40,6 @@
 - url: https://github.com/roboll/helmfile/releases/download/v0.144.0/helmfile_linux_arm64
   sha256: 8461bbb13ba23f4333dc99d96bf7a24c283cd7683e746acf639d80bbd828926a
   timestamp: 2022-03-31 05:32:30+00:00
-- url: https://github.com/helmfile/helmfile/releases/download/v0.159.0/helmfile_0.159.0_linux_amd64.tar.gz
-  sha256: 84879d24be2343925b4ba8ebe42640dda74a617904686d49cd7141d99f91506d
-  timestamp: 2023-11-27 01:16:23+00:00
-- url: https://github.com/helmfile/helmfile/releases/download/v0.159.0/helmfile_0.159.0_linux_arm64.tar.gz
-  sha256: ea6cb72bfe1420509f1182560f8b37169fabf7e9cd2dd03adb4c46cc6cb5d228
-  timestamp: 2023-11-27 01:16:23+00:00
 - url: https://github.com/helmfile/helmfile/releases/download/v0.160.0/helmfile_0.160.0_linux_amd64.tar.gz
   sha256: 697830fa64aa51bb0db25e1bf06a2eeb875c21f69a098f0fad58de79b4338cc8
   timestamp: 2023-12-25 12:31:37+00:00
@@ -340,3 +334,9 @@
 - url: https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_linux_arm64.tar.gz
   sha256: fe86044ea1499d1b2b4650ec73f8929371db162897c04b37263b3000e645bdd9
   timestamp: 2026-12-07 18:04:12+00:00
+- url: https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_amd64.tar.gz
+  sha256: 8508bb7791ec5e934810f41f5d4919677819723499153245d182294c103ba563
+  timestamp: 2026-12-11 12:04:00+00:00
+- url: https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_arm64.tar.gz
+  sha256: 4cc00f45bfab617804d442c157e9c1cf302ec762508316d2108e501717390aec
+  timestamp: 2026-12-11 12:04:00+00:00
