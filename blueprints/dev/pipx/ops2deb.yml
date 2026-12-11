@@ -1,7 +1,6 @@
 name: pipx
 matrix:
   versions:
-    - 1.10.1
     - 1.11.0
     - 1.11.1
     - 1.11.2
@@ -51,6 +50,7 @@ matrix:
     - 1.19.3
     - 1.19.4
     - 1.20.0
+    - 1.21.0
 architecture: all
 homepage: https://github.com/pypa/pipx
 summary: execute binaries from Python packages in isolated environments

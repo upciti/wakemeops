@@ -28,12 +28,6 @@
 - url: https://github.com/GoogleContainerTools/skaffold/releases/download/v1.37.1/skaffold-linux-arm64
   sha256: aff259f2336d1090cd34c129fb0f894ace50ed34abd4fd262f4fe6ded585bc88
   timestamp: 2022-03-31 03:40:33+00:00
-- url: https://github.com/GoogleContainerTools/skaffold/releases/download/v1.39.0/skaffold-linux-amd64
-  sha256: 0b0d1a213ca1726b4c70da39e1f5856f3a221733fe26b1ffea447dbffaceefbc
-  timestamp: 2022-06-23 23:19:10+00:00
-- url: https://github.com/GoogleContainerTools/skaffold/releases/download/v1.39.0/skaffold-linux-arm64
-  sha256: 3c5797dc0c1877c9675e46abcdda84298edb310019e11e8575828170845098c6
-  timestamp: 2022-06-23 23:19:10+00:00
 - url: https://github.com/GoogleContainerTools/skaffold/releases/download/v1.39.1/skaffold-linux-amd64
   sha256: 0c2c221734d449e5e0db00b303d063be9bc733402bea0663c47dcafca8aa71d0
   timestamp: 2022-06-28 04:04:32+00:00
@@ -328,3 +322,9 @@
 - url: https://github.com/GoogleContainerTools/skaffold/releases/download/v2.25.0/skaffold-linux-arm64
   sha256: 416f5fed2009c2b4adc62ae887ee5fc19ff08cc8a0250b81d8682d55626a75fd
   timestamp: 2026-09-17 00:10:38+00:00
+- url: https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-amd64
+  sha256: 29ddc9e660d7a244ed8e896391720c0c9ffb30c8a388df0714ff868f58597f8e
+  timestamp: 2026-12-11 18:03:37+00:00
+- url: https://github.com/GoogleContainerTools/skaffold/releases/download/v2.26.0/skaffold-linux-arm64
+  sha256: 3c5cef74dc734cef7571123d15dab354fa903616ef2af38f451165e885ad942d
+  timestamp: 2026-12-11 18:03:37+00:00
