@@ -595,3 +595,12 @@
 - url: https://dl.k8s.io/release/v1.37.4/bin/linux/arm64/kubectl
   sha256: 266da77a984d697e61062c7e37ddfee81b95804913ea7e564a9188a04784d871
   timestamp: 2026-12-09 12:04:19+00:00
+- url: https://dl.k8s.io/release/v1.38.0/bin/linux/amd64/kubectl
+  sha256: 1926169e7cc6b4db41157ea544fb523ef2bf610602d2685839e5628fea9c6cdd
+  timestamp: 2026-12-19 12:03:46+00:00
+- url: https://dl.k8s.io/release/v1.38.0/bin/linux/arm/kubectl
+  sha256: 6553451fc0cc40e0368d75c70042f8349965aba1d165705578bab20e475c5c53
+  timestamp: 2026-12-19 12:03:46+00:00
+- url: https://dl.k8s.io/release/v1.38.0/bin/linux/arm64/kubectl
+  sha256: 221b7e17e75568a6b65f8c73e8c2db5392784c0083328b83e9c80e603817eee0
+  timestamp: 2026-12-19 12:03:46+00:00
