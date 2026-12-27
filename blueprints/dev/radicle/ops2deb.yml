@@ -1,0 +1,31 @@
+name: radicle
+matrix:
+  architectures:
+    - amd64
+    - arm64
+  versions:
+    - 1.11.0
+homepage: https://radicle.dev/
+summary: sovereign, peer-to-peer code forge built on Git
+description: |-
+  Radicle lets developers collaborate on code without relying on a centralized
+  hosting platform. Repositories are replicated across peers in a decentralized
+  manner, and issues and patches are stored in Git as cryptographically signed
+  objects, so users stay in full control of their data and workflow. This
+  package ships the rad command-line interface, the radicle-node network daemon
+  and the git-remote-rad helper, which lets Git push to and fetch from rad://
+  URLs.
+depends:
+  - git
+recommends:
+  - openssh-client
+fetch:
+  url: https://files.radicle.dev/releases/{{version}}/radicle-{{version}}-{{target}}-unknown-linux-musl.tar.xz
+  targets:
+    amd64: x86_64
+    arm64: aarch64
+install:
+  - radicle-{{version}}-{{target}}-unknown-linux-musl/bin/rad:/usr/bin/rad
+  - radicle-{{version}}-{{target}}-unknown-linux-musl/bin/radicle-node:/usr/bin/radicle-node
+  - radicle-{{version}}-{{target}}-unknown-linux-musl/bin/git-remote-rad:/usr/bin/git-remote-rad
+  - radicle-{{version}}-{{target}}-unknown-linux-musl/man/man1:/usr/share/man/man1
