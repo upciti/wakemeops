@@ -1,42 +1,86 @@
-name: mattermost-desktop
-matrix:
-  versions:
-    - 6.0.4
-    - 6.1.2
-    - 6.2.2
-    - 6.3.0
-    - 6.3.1
-    - 6.3.2
-    - 6.4.1
-homepage: https://mattermost.com
-summary: desktop application for Mattermost
-description: |-
-  Mattermost is an open source platform for secure communication, collaboration,
-  and orchestration of work across teams and tools.
+- name: mattermost-desktop
+  matrix:
+    versions:
+      - 6.0.4
+      - 6.1.2
+      - 6.2.2
+      - 6.3.0
+      - 6.3.1
+      - 6.3.2
+  homepage: https://mattermost.com
+  summary: desktop application for Mattermost
+  description: |-
+    Mattermost is an open source platform for secure communication, collaboration,
+    and orchestration of work across teams and tools.
 
-  Mattermost is built specifically for software development and engineering use
-  cases and integrates deeply with a rich ecosystem of third-party developer
-  tools. Mattermost gives companies full control over their data; with self-
-  hosted and private cloud deployment options and access to the source code,
-  developers can contribute directly to a shared, flexible, and extensible
-  platform built just for them.
-fetch: https://releases.mattermost.com/desktop/{{version}}/mattermost-desktop-{{version}}-linux-x64.tar.gz
-install:
-  - content: |-
-      [Desktop Entry]
-      Name=Mattermost
-      Comment=Mattermost Desktop application for Linux
-      Exec="/opt/mattermost-desktop/mattermost-desktop"
-      Terminal=false
-      Type=Application
-      Icon=/opt/mattermost-desktop/app_icon.png
-      Categories=Network;InstantMessaging;
-    path: /usr/share/applications/mattermost.desktop
-script:
-  - sed -i "s/dh_strip --no-ddebs/true/" {{debian}}/rules
-  - install -d {{src}}/opt
-  - find . -type f -exec chmod 644 -- {} +
-  - find . -type d -exec chmod 775 -- {} +
-  - chmod 755 mattermost-desktop-{{version}}-linux-x64/mattermost-desktop
-  - mv mattermost-desktop-{{version}}-linux-x64 {{src}}/opt/mattermost-desktop
-  - ln -s /opt/mattermost-desktop/mattermost-desktop {{src}}/usr/bin/mattermost-desktop
+    Mattermost is built specifically for software development and engineering use
+    cases and integrates deeply with a rich ecosystem of third-party developer
+    tools. Mattermost gives companies full control over their data; with self-
+    hosted and private cloud deployment options and access to the source code,
+    developers can contribute directly to a shared, flexible, and extensible
+    platform built just for them.
+  fetch: https://releases.mattermost.com/desktop/{{version}}/mattermost-desktop-{{version}}-linux-x64.tar.gz
+  install:
+    - content: |-
+        [Desktop Entry]
+        Name=Mattermost
+        Comment=Mattermost Desktop application for Linux
+        Exec="/opt/mattermost-desktop/mattermost-desktop"
+        Terminal=false
+        Type=Application
+        Icon=/opt/mattermost-desktop/app_icon.png
+        Categories=Network;InstantMessaging;
+      path: /usr/share/applications/mattermost.desktop
+  script:
+    - sed -i "s/dh_strip --no-ddebs/true/" {{debian}}/rules
+    - install -d {{src}}/opt
+    - find . -type f -exec chmod 644 -- {} +
+    - find . -type d -exec chmod 775 -- {} +
+    - chmod 755 mattermost-desktop-{{version}}-linux-x64/mattermost-desktop
+    - mv mattermost-desktop-{{version}}-linux-x64 {{src}}/opt/mattermost-desktop
+    - ln -s /opt/mattermost-desktop/mattermost-desktop {{src}}/usr/bin/mattermost-desktop
+
+- name: mattermost-desktop
+  matrix:
+    versions:
+      - 6.4.1
+  homepage: https://mattermost.com
+  summary: desktop application for Mattermost
+  description: |-
+    Mattermost is an open source platform for secure communication, collaboration,
+    and orchestration of work across teams and tools.
+
+    Mattermost is built specifically for software development and engineering use
+    cases and integrates deeply with a rich ecosystem of third-party developer
+    tools. Mattermost gives companies full control over their data; with self-
+    hosted and private cloud deployment options and access to the source code,
+    developers can contribute directly to a shared, flexible, and extensible
+    platform built just for them.
+  fetch: https://releases.mattermost.com/desktop/{{version}}/mattermost-desktop-{{version}}-linux-x64.tar.gz
+  install:
+    - content: |-
+        [Desktop Entry]
+        Name=Mattermost
+        Comment=Mattermost Desktop application for Linux
+        Exec="/opt/mattermost-desktop/com.Mattermost.Desktop"
+        Terminal=false
+        Type=Application
+        Icon=/opt/mattermost-desktop/app_icon.png
+        Categories=Network;InstantMessaging;
+        StartupWMClass=com.Mattermost.Desktop
+      path: /usr/share/applications/mattermost.desktop
+    - content: |-
+        #!/bin/sh
+        set -e
+        chmod 4755 /opt/mattermost-desktop/chrome-sandbox
+      path: debian/postinst
+  script:
+    - sed -i "s/dh_strip --no-ddebs/true/" {{debian}}/rules
+    - install -d {{src}}/opt
+    - find . -type f -exec chmod 644 -- {} +
+    - find . -type d -exec chmod 775 -- {} +
+    - chmod 755 mattermost-desktop-{{version}}-linux-x64/com.Mattermost.Desktop
+    - chmod 755 mattermost-desktop-{{version}}-linux-x64/chrome-sandbox
+    - chmod 755 mattermost-desktop-{{version}}-linux-x64/chrome_crashpad_handler
+    - mv mattermost-desktop-{{version}}-linux-x64 {{src}}/opt/mattermost-desktop
+    - ln -s /opt/mattermost-desktop/com.Mattermost.Desktop {{src}}/usr/bin/mattermost-desktop
