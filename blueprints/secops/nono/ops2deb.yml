@@ -1,0 +1,25 @@
+name: nono
+matrix:
+  architectures:
+    - amd64
+    - arm64
+  versions:
+    - 0.84.0
+homepage: https://nono.sh
+summary: kernel-enforced sandbox for AI agents and the tools they run
+description: |-
+  nono runs coding agents such as Claude Code, Codex or OpenCode, or any other
+  command, with explicit permissions for files, network access, environment
+  variables and credentials. It relies on Landlock and does not require root
+  privileges. It can also inject API keys through a proxy so that they are never
+  exposed to the agent, filter outbound traffic by domain, verify the origin of
+  skills and instruction files with Sigstore, keep a tamper-evident audit log of
+  sessions, and roll back file changes. Policies are defined in composable JSON
+  profiles.
+fetch:
+  url: https://github.com/nolabs-ai/nono/releases/download/v{{version}}/nono-v{{version}}-{{target}}.tar.gz
+  targets:
+    amd64: x86_64-unknown-linux-gnu
+    arm64: aarch64-unknown-linux-gnu
+install:
+  - nono:/usr/bin/nono
