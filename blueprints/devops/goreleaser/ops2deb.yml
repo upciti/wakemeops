@@ -4,7 +4,6 @@ matrix:
     - amd64
     - arm64
   versions:
-    - 2.4.2
     - 2.4.3
     - 2.4.4
     - 2.4.5
@@ -54,6 +53,7 @@ matrix:
     - 2.20.2
     - 2.20.5
     - 2.20.6
+    - 2.20.7
 homepage: https://goreleaser.com
 summary: release Go projects as fast and easily as possible
 description: |-
