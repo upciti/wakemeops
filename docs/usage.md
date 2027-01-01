@@ -41,7 +41,7 @@ sudo apt install {{ repository.components.terminal.packages|sample(5)|map(attrib
 
 ### Repository priority
 
-Dependending on your use case, you may want to lower the priority of the wakemeops repository
+Depending on your use case, you may want to lower the priority of the wakemeops repository
 to give packages from your distribution precedence over the ones from wakemeops. In other words,
 APT will always prefer a package from your distribution even if its version is lower than the one
 hosted by wakemeops.
